@@ -40,22 +40,21 @@ Todos os dados processados pela extensão são anonimizados:
 
 ## 5. Compartilhamento de Dados
 
-- A extensão **não compartilha** dados com terceiros.
+- A extensão compartilha os dados apenas com o modelo LLM da Google.
 - Nenhuma informação é enviada para serviços de análise, publicidade ou rastreamento.
 
-
-## 7. Direitos do Usuário
+## 6. Direitos do Usuário
 
 O usuário pode, a qualquer momento:
 
 - Desinstalar a extensão, removendo todos os dados locais associados
 - Limpar os dados armazenados pela extensão nas configurações do navegador
 
-## 8. Alterações nesta Política
+## 7. Alterações nesta Política
 
 Eventuais atualizações serão publicadas nesta página com a data de revisão atualizada. O uso contínuo da extensão após alterações constitui aceitação da política revisada.
 
-## 9. Contato
+## 8. Contato
 
 Para dúvidas sobre esta política de privacidade, entre em contato:
 
